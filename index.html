@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Vindhya ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- COUNTDOWN SCREEN -->
+    <section id="countdownPage" class="countdown-screen">
+        <div class="countdown-content">
+            <div class="glow-heart">♡</div>
+            <p class="eyebrow">A LITTLE SURPRISE IS WAITING</p>
+            <h1>Something Special<br>Is Coming...</h1>
+            <p class="countdown-sub">A day made just for you, Vindhya ❤️</p>
+
+            <div class="timer">
+                <div><span id="days">00</span><small>Days</small></div>
+                <div><span id="hours">00</span><small>Hours</small></div>
+                <div><span id="minutes">00</span><small>Minutes</small></div>
+                <div><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+
+            <p class="date-note">10 December 2026 · 12:00 AM IST</p>
+            <p class="bottom-note">Made with love, just for you ✨</p>
+        </div>
+    </section>
+
+    <!-- BIRTHDAY WEBSITE -->
+    <main id="birthdayPage" class="hidden">
+
+        <canvas id="fireworks"></canvas>
+
+        <button id="musicBtn" class="music-button">♫ Play Music</button>
+        <audio id="bgMusic" src="nuvvena.mp3.mp3" loop></audio>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">A SPECIAL DAY FOR A SPECIAL PERSON</p>
+                <h1>Happy Birthday<br><span>Vindhya ❤️</span></h1>
+                <p>Some friendships are blessings… and she's one of mine.</p>
+                <button id="startBtn" class="primary-button">Open Your Surprise ♡</button>
+                <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
+            </div>
+        </section>
+
+        <!-- FRIENDSHIP MEMORIES -->
+        <section class="section" id="memories">
+            <p class="eyebrow">CHAPTER ONE</p>
+            <h2>Our Little Story</h2>
+            <p class="section-intro">Some moments become memories. Some memories become special.</p>
+
+            <div class="memory-grid">
+                <article class="memory-card">
+                    <img src="couple-cafe-portrait.jpg.jpg" >
+                    
+                </article>
+
+                <article class="memory-card">
+                    <img src="couple-photo-2.jpg.jpeg" >
+                    
+                </article>
+
+                <article class="memory-card">
+                    <img src="couple-cafe-wide.jpg.jpg">
+                    
+                </article>
+
+                <article class="memory-card">
+                    <img src="couple-diwali.jpg.png">
+                    
+                </article>
+
+                <article class="memory-card">
+                    <img src="couple-watercolor.jpg.jpg">
+                    
+                </article>
+
+                <article class="memory-card">
+                    <img src="diwalijv.jpeg">
+                    
+                </article>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="section quiz-section" id="quiz">
+            <p class="eyebrow">A LITTLE MEMORY TEST</p>
+            <h2>How Well Do You Remember Us?</h2>
+            <p class="section-intro">Let's see how many memories you can unlock!</p>
+
+            <div class="quiz-box">
+                <p id="level">Question 1 of 4</p>
+                <h3 id="question">Where did our story begin?</h3>
+                <div id="answers" class="answers"></div>
+                <p id="feedback" aria-live="polite"></p>
+                <button id="nextQuestion" class="primary-button hidden">Next Question →</button>
+            </div>
+        </section>
+
+        <!-- HEART GAME -->
+        <section class="section heart-section">
+            <p class="eyebrow">ONE MORE LITTLE SURPRISE</p>
+            <h2>Find Three Hearts ❤️</h2>
+            <p class="section-intro">Tap any three hearts to unlock your memories.</p>
+
+            <div class="heart-grid">
+                <button class="heart" aria-label="Heart 1">♡</button>
+                <button class="heart" aria-label="Heart 2">♡</button>
+                <button class="heart" aria-label="Heart 3">♡</button>
+                <button class="heart" aria-label="Heart 4">♡</button>
+                <button class="heart" aria-label="Heart 5">♡</button>
+                <button class="heart" aria-label="Heart 6">♡</button>
+            </div>
+            <p id="heartStatus" aria-live="polite">0 / 3 hearts found</p>
+            <p id="unlockStatus">Complete the quiz and find three hearts to unlock the album.</p>
+        </section>
+
+        <!-- ALBUM -->
+        <section id="album" class="section hidden">
+            <p class="eyebrow">UNLOCKED MEMORIES</p>
+            <h2>Our Beautiful Little Gallery 📸</h2>
+            <p class="section-intro">Eleven pictures. So many memories.</p>
+
+            <div class="photo-gallery">
+                <img src="couple-cafe-portrait.jpg.jpg" alt="Memory 1" class="gallery-photo">
+                <img src="couple-cafe-wide.jpg.jpg" alt="Memory 2" class="gallery-photo">
+                <img src="couple-diwali.jpg.png" alt="Memory 3" class="gallery-photo">
+                <img src="couple-diwali.jpg.png" alt="Memory 4" class="gallery-photo">
+                <img src="couple-photo-2.jpg.jpeg" alt="Memory 5" class="gallery-photo">
+                <img src="couple-watercolor.jpg.jpg" alt="Memory 6" class="gallery-photo">
+                <img src="diwalijv.jpeg" alt="Memory 7" class="gallery-photo">
+                <img src="jvblack.jpeg" alt="Memory 8" class="gallery-photo">
+                <img src="jvjvjvpinkwhte.jpeg" alt="Memory 9" class="gallery-photo">
+                <img src="kurthajv.jpeg" alt="Memory 10" class="gallery-photo">
+                <img src="vindhya-solo.jpg.jpg" alt="Memory 11" class="gallery-photo">
+            </div>
+
+            <div id="lightbox" class="lightbox hidden">
+                <button id="closeLightbox" class="close-lightbox" aria-label="Close image">×</button>
+                <img id="lightboxImage" src="" alt="Enlarged memory">
+            </div>
+
+            <!-- VIDEO -->
+            <div class="video-area">
+                <h2>A Little Video For You 🎥</h2>
+                <video controls playsinline preload="metadata">
+                    <source src="birthday-video.mp4.mp4" type="video/mp4">
+                    Your browser does not support this video.
+                </video>
+            </div>
+        </section>
+
+        <!-- LETTER -->
+        <section id="letter" class="section letter-section hidden">
+            <p class="eyebrow">A LETTER FROM MY HEART</p>
+            <h2>For You, Vindhya 💌</h2>
+
+            <div class="letter-paper">
+                <h3>My Dear Vindhya,</h3>
+
+                <p>Happy Birthday! ❤️</p>
+
+                <p>First of all, I want to wish you a day filled with happiness, smiles and beautiful memories. You are a very special person in my life, and I wanted to create something different for your birthday.</p>
+
+                <p>From Pushkaravanam to May 1, from our first date at Up Top Cafe to our temple memory, every little moment has its own place in my heart.</p>
+
+                <p>Our Rajahmundry movie outing, our bus journeys, our photo booth memories and all those little conversations are things I will always remember.</p>
+
+                <p>Even when distance keeps us apart, these memories make the days feel closer. I hope your new year brings you confidence, peace, success and everything you are working towards.</p>
+
+                <p>Thank you for being part of my story. Keep smiling, keep dreaming and never stop being yourself.</p>
+
+                <p>Once again, a very happy birthday, Vindhya. ❤️</p>
+
+                <p class="signature">Eppatiki Nee Jashu ❤️</p>
+            </div>
+        </section>
+
+        <!-- ACCEPT / REJECT -->
+        <section class="section love-section">
+            <p class="eyebrow">ONE LAST QUESTION</p>
+            <h2>I LOVE YOU ❤️</h2>
+            <p class="love-question">Will you accept this little surprise?</p>
+
+            <div class="love-buttons">
+                <button id="acceptBtn" class="accept-button">ACCEPT ❤️</button>
+                <button id="rejectBtn" class="reject-button">REJECT</button>
+            </div>
+
+            <p id="loveResponse" aria-live="polite"></p>
+        </section>
+
+        <!-- FINAL SURPRISE -->
+        <section class="final-section">
+            <p class="eyebrow">UNTIL WE MAKE MORE MEMORIES</p>
+            <h2>One Last Message ❤️</h2>
+            <button id="finalBtn" class="primary-button">Open Your Final Surprise</button>
+            <p id="finalMessage" class="final-message hidden">
+                Happy Birthday, my favourite person. I wish I could be there beside you today. Until that day comes, remember that someone in Punjab is thinking about you. Distance is temporary, but you will always be special to me. ❤️
+            </p>
+        </section>
+
+        <footer>
+            Made with ❤️ by Jashu · December 10, 2026
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
